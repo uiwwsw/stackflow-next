@@ -1,4 +1,4 @@
 {
-  "description": "Unofficial slide transitions, swipe-back and scroll restoration for the Next.js App Router. Uses Next.js Cache Components, @stackflow/core and the View Transitions API.",
+  "description": "Page transitions for the Next.js App Router: app-style slide animations, iOS-style swipe back and scroll restoration, with Server Components and SSR intact. Unofficial; uses Next.js Cache Components, @stackflow/core and the View Transitions API.",
   "homepage": "https://stackflow-next.vercel.app"
 }

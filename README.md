@@ -2,7 +2,7 @@
 
 <h1>@uiwwsw/stackflow-next</h1>
 
-<p>Stackflow-style stack navigation for the Next.js App Router, with server rendering left intact.</p>
+<p>Page transitions for the Next.js App Router: app-style slide animations, iOS-style swipe back and per-screen scroll restoration, with Server Components and SSR left intact.</p>
 
 <p>
   <a href="https://www.npmjs.com/package/@uiwwsw/stackflow-next"><img alt="npm version" src="https://img.shields.io/npm/v/@uiwwsw/stackflow-next?style=flat-square"></a>
