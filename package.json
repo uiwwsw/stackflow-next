@@ -1,6 +1,6 @@
 {
   "name": "@uiwwsw/stackflow-next",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "type": "module",
   "description": "Page transitions for the Next.js App Router: app-style slide animations, iOS-style swipe back and scroll restoration with Server Components intact. Unofficial, built on Next.js Cache Components, @stackflow/core and the View Transitions API.",
   "keywords": [
