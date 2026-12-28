@@ -1,5 +1,8 @@
 import { CompareStage, CopyInstall } from './compare';
 
+import { homepage } from '../../../package.json';
+export const metadata = { alternates: { canonical: new URL('/', homepage) } };
+
 const repository = 'https://github.com/uiwwsw/stackflow-next';
 const npm = 'https://www.npmjs.com/package/@uiwwsw/stackflow-next';
 
